@@ -1,8 +1,10 @@
 {
   "name": "refund-api",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {},
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "tsx watch src/server.ts"
+  },
   "author": "Victor Castro",
   "license": "ISC",
   "description": "Refund request API",
