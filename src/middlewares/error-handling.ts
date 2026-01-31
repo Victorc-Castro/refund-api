@@ -2,7 +2,7 @@ import { AppError } from "@/utils/AppError"
 import { ErrorRequestHandler, request } from "express"
 import { ZodError } from "zod"
 
-export const errrorHandling: ErrorRequestHandler = (
+export const errorHandling: ErrorRequestHandler = (
   error,
   request,
   response,
