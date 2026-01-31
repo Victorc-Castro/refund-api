@@ -34,3 +34,19 @@ model User {
 
   @@map("users")
 }
+
+model Refunds {
+  id String @id @default(uuid())
+  name String
+  amount Float
+  category Category
+  filename String
+
+  userId String @map("user_id")
+  user User @relation(fields: [userId], references: [id])
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime? @updatedAt @map("updated_at")
+
+  @@map("refunds")
+}
