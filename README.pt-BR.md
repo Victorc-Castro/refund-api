@@ -1,5 +1,7 @@
 ## 💸 Refund API
 
+[🇺🇸 Read this documentation in English](./README.md)
+
 Refund API é uma API REST desenvolvida para gerenciar solicitações de reembolso em ambientes corporativos.
 
 O sistema permite que colaboradores enviem solicitações de reembolso, enquanto gestores podem revisar, buscar e acompanhar essas solicitações, utilizando autenticação e controle de acesso baseado em papéis (RBAC).
