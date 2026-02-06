@@ -1,5 +1,7 @@
 ## 💸 Refund API
 
+[🇧🇷 Leia esta documentação em Português](./README.pt-BR.md)
+
 Refund API is a REST API designed to manage reimbursement requests within corporate environments.
 
 The system allows employees to submit reimbursement requests, while managers can review, search, and track these requests, utilizing authentication and Role-Based Access Control (RBAC).
