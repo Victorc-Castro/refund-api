@@ -1,0 +1,308 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Refund
+meta:
+  id: wrk_563966c7ee5f48599ce92f538aeff4cd
+  created: 1769802754192
+  modified: 1769802754192
+  description: ""
+collection:
+  - name: Users
+    meta:
+      id: fld_60285126cb9e4db4b5b7488f8dc0802f
+      created: 1769882122602
+      modified: 1769882185539
+      sortKey: -1769882122602
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Create
+        meta:
+          id: req_be90d459888741f9bfcb888f393cd584
+          created: 1769882130848
+          modified: 1770147260353
+          isPrivate: false
+          description: ""
+          sortKey: -1769882130848
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Igor",
+            	"email": "igor@email.com",
+            	"password": "123456"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: users
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+  - name: Sessions
+    meta:
+      id: fld_ed0a131217444f0db855d0718c3e4b34
+      created: 1770136021309
+      modified: 1770136052044
+      sortKey: -1770136021309
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Create
+        meta:
+          id: req_d0d04c8349d04a19afa4b4e7c813ab13
+          created: 1770136054488
+          modified: 1770342307696
+          isPrivate: false
+          description: ""
+          sortKey: -1770136054488
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "victor@email.com",
+            	"password": "123456"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: sessions
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+  - name: Refunds
+    meta:
+      id: fld_db7db6fa68d64685866c5be8f1fe4cce
+      created: 1770137903525
+      modified: 1770137931066
+      sortKey: -1770137903525
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Create
+        meta:
+          id: req_a049809e4c2c4eb79ce12f479b0387ec
+          created: 1770137935005
+          modified: 1770147304946
+          isPrivate: false
+          description: ""
+          sortKey: -1770137935005
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Uber para palestra",
+            	"category": "transport",
+            	"amount": 45.90,
+            	"filename": "asfas4884fhw48rfh49w8h8432q3s.png"
+            	
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: "{% response 'body', 'req_d0d04c8349d04a19afa4b4e7c813ab13',
+            'b64::JC50b2tlbg==::46b', 'always', 60 %}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Index
+        meta:
+          id: req_8d677c8fbc9b4772b7bf50cdfd3c1d71
+          created: 1770146469967
+          modified: 1770340229878
+          isPrivate: false
+          description: ""
+          sortKey: -1770146469967
+        method: GET
+        parameters:
+          - name: name
+            value: igor
+            description: ""
+            disabled: true
+          - name: perPage
+            value: "10"
+            description: ""
+            disabled: false
+          - name: page
+            value: "1"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: "{% response 'body', 'req_d0d04c8349d04a19afa4b4e7c813ab13',
+            'b64::JC50b2tlbg==::46b', 'always', 60 %}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}/972c0415-8ff3-4c75-961e-3f19f7d6555e"
+        name: Show
+        meta:
+          id: req_7001075a03fd4fbd9d65ab484ea2d1fd
+          created: 1770340523755
+          modified: 1770340798952
+          isPrivate: false
+          description: ""
+          sortKey: -1770340523755
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: "{% response 'body', 'req_d0d04c8349d04a19afa4b4e7c813ab13',
+            'b64::JC50b2tlbg==::46b', 'always', 60 %}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: refunds
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+  - name: Uploads
+    meta:
+      id: fld_22af6ac8c3b54e5ca088acdb5a29f8bc
+      created: 1770342160043
+      modified: 1770342178177
+      sortKey: -1770342160043
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Create
+        meta:
+          id: req_414263c79f574841a8878c3d2ec82400
+          created: 1770342179105
+          modified: 1770347050665
+          isPrivate: false
+          description: ""
+          sortKey: -1770342179105
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: file
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\victo\OneDrive\Pictures\comprovante.png
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: "{% response 'body', 'req_d0d04c8349d04a19afa4b4e7c813ab13',
+            'b64::JC50b2tlbg==::46b', 'always', 60 %}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}/35b735ba1cf042eba7aa-comprovante.png"
+        name: Show
+        meta:
+          id: req_3fd8af00061b44cbbb476514ebde6410
+          created: 1770346979898
+          modified: 1770347061821
+          isPrivate: false
+          description: ""
+          sortKey: -1770346979898
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: uploads
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_352e4b7e39792f8f84a3cdd3e76dea85db83f02c
+    created: 1769802754194
+    modified: 1769802754194
+environments:
+  name: Base Environment
+  meta:
+    id: env_352e4b7e39792f8f84a3cdd3e76dea85db83f02c
+    created: 1769802754193
+    modified: 1769802904228
+    isPrivate: false
+  data:
+    BASE_URL: http://localhost:3333
