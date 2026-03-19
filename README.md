@@ -24,13 +24,13 @@ During the development of the Refund API, I practiced fundamental concepts for b
 
 ## 💻 Project Structure
 
-├── node_modules # Dependencies (ignored by Git)
+├── node_modules  #Dependencies (ignored by Git)
 
-├── prisma # Prisma schema, migrations, and client
+├── prisma  #Prisma schema, migrations, and client
 
-├── src # Backend source code
+├── src  #Backend source code
 
-├── tmp # Temporary files (local uploads)
+├── tmp   #Temporary files (local uploads)
 
 ├── .gitignore
 
@@ -42,9 +42,9 @@ During the development of the Refund API, I practiced fundamental concepts for b
 
 ├── README-pt-BR.md
 
-├── requests_insomnia.yaml # API request collection for testing
+├── requests_insomnia.yaml  #API request collection for testing
 
-└── tsconfig.json # TypeScript configurations
+└── tsconfig.json   #TypeScript configurations
 
 ## 💾 Prerequisites
 
